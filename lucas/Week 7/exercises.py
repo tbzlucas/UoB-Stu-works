@@ -55,3 +55,15 @@ num2 = int(input("Enter the second number: "))
 total = num1 + num2
 
 print("The sum is:", total)
+
+# + Addition: adds two numbers (5 + 3 = 8)
+# - Subtraction: takes one number away from another (5 - 3 = 2)
+# = Assignment: gives a value to a variable (x = 5)
+# / Division: divides numbers (10 / 2 = 5.0)
+# % Modulo: gives the remainder after division (10 % 3 = 1)
+# and: True if both conditions are True
+# or: True if at least one condition is True
+# not: reverses True and False (not True = False)
+
+# -6
+# 6
